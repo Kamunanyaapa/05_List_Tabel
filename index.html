@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>List dan Tabel - Klub Fotografi Senja</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 32px auto; padding: 0 18px; color: #3a2a1a; line-height: 1.6; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #d8bf9c; padding: 10px; text-align: left; }
+    th { background: #fff0dc; }
+  </style>
+</head>
+<body>
+
+  <h1>Informasi Kegiatan Klub Fotografi Senja</h1>
+
+  <!-- ul = unordered list: daftar TANPA urutan (bullet) -->
+  <h2>Jenis Kegiatan</h2>
+  <ul>
+    <li>Hunting foto bersama</li>
+    <li>Belajar editing dasar</li>
+    <li>Pameran karya anggota</li>
+  </ul>
+
+  <!-- ol = ordered list: daftar BERURUTAN (angka 1, 2, 3) -->
+  <h2>Alur Pendaftaran</h2>
+  <ol>
+    <li>Baca jadwal kegiatan</li>
+    <li>Hubungi pengurus klub</li>
+    <li>Siapkan kamera atau ponsel</li>
+    <li>Hadiri kegiatan</li>
+  </ol>
+
+  <!-- Tabel: thead = kepala, tbody = isi, tfoot = kaki -->
+  <h2>Jadwal Kegiatan</h2>
+  <table>
+    <thead>
+      <tr>
+        <!-- th = sel judul kolom -->
+        <th scope="col">Hari</th>
+        <th scope="col">Kegiatan</th>
+        <th scope="col">Lokasi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <!-- td = sel isi data -->
+        <td>Rabu</td>
+        <td>Belajar editing dasar</td>
+        <td>Ruang C</td>
+      </tr>
+      <tr>
+        <td>Sabtu</td>
+        <td>Hunting foto bersama</td>
+        <td>Taman kampus</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <!-- colspan="3" = satu sel melebar menutupi 3 kolom -->
+        <td colspan="3">Jadwal adalah contoh fiktif, bukan pengumuman nyata.</td>
+      </tr>
+    </tfoot>
+  </table>
+
+</body>
+</html>
